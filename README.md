@@ -21,16 +21,28 @@ It searches YouTube natively, extracts audio stream URLs, and hands playback to 
 - MPD configured to allow HTTP stream playback
 - `yt-dlp` installed (required; used for stream URL extraction)
 
+## Clone
+
+```bash
+git clone https://github.com/Blend973/go-yt.git
+```
+
+## Build
+
+```bash
+go build -o go-yt ./cmd/go-yt/
+```
+
 ## Run
 
 ```bash
-go run ./cmd/go-yt
+go-yt
 ```
 
 Optional flags:
 
 ```bash
-go run ./cmd/go-yt --mpd-addr 127.0.0.1:6600 --mpd-password secret
+go-yt --mpd-addr 127.0.0.1:6600 --mpd-password secret
 ```
 
 Environment variables:
